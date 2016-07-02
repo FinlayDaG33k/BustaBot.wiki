@@ -1,5 +1,3 @@
-
-# Configuration
 Now that we now some settings, let's go and configure the bot!  
 To make it easier to configure, I have put all the settings that you need on top!
 
