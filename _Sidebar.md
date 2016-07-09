@@ -1,4 +1,3 @@
 - [Home](https://github.com/FinlayDaG33k/BustaBot/wiki)
 - [Preparing for the Bot](https://shorty.finlaydag33k.nl/3IlYFii5)
-- [Configuring the Bot](https://shorty.finlaydag33k.nl/uF7HtasI)
-    - (Optional) Configuring Telegram (Coming Soon)
+- [FAQ](https://shorty.finlaydag33k.nl/ykWFUqEW)
