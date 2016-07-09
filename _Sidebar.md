@@ -1,3 +1,3 @@
 - [Home](https://github.com/FinlayDaG33k/BustaBot/wiki)
-- [Preparing for the Bot](https://shorty.finlaydag33k.nl/3IlYFii5)
+- [Using the Bot](https://shorty.finlaydag33k.nl/3IlYFii5)
 - [FAQ](https://shorty.finlaydag33k.nl/ykWFUqEW)
